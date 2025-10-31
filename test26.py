@@ -1,0 +1,48 @@
+class Usuario:
+    def __init__(self, nombre, apellidos, edad, direccion, telefono):
+        self.nombre = nombre
+        self.apellidos = apellidos
+        self.edad = edad
+        self.direccion = direccion
+        self.telefono = telefono
+        
+        def iniciar_sesion(self):
+            print("El usuario ha iniciado la sesión.")
+        def cerrar_sesion(self):
+            print("El usuario ha cerrado la sesión.")
+        def cambiar_nombre_perfil(self):
+            print("Se cambió el nombre.")
+        
+usuario1 = Usuario("Nacho", "Dapena Teijeiro", )
+    
+    
+    
+    
+    
+    
+    
+   ''' # Atributos
+    nombre = "Sin nombre"
+    apellidos = "Sin apellidos"
+    edad = 0
+    direccion = "Sin dirección"
+    telefono = "Sin teléfono"
+    
+    # Métodos
+    def iniciar_sesion(self):
+        print("El usuario ha iniciado la sesión.")
+    def cerrar_sesion(self):
+        print("El usuario ha cerrado la sesión.")
+    def cambiar_nombre_perfil(self):
+        print("Se cambió el nombre.")
+        
+# Instanciación
+usuario_1 = Usuario()
+# Inicialización de datos
+usuario_1.nombre = "Nacho"
+usuario_1.apellidos = "Dapena Teijeiro"
+usuario_1.edad = 55
+usuario_1.direccion = "C/ Julio A. Castro Cardus n.4-5º-G"
+usuario_1.telefono = "974212768"
+
+print(usuario_1)'''
