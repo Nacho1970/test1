@@ -1,5 +1,8 @@
 class Usuario:
     def __init__(self, nombre, apellidos, edad, direccion, telefono):
+        # Atributos de clase
+        hora_ultimo_inicio = none
+        
         self.nombre = nombre
         self.apellidos = apellidos
         self.edad = edad
@@ -13,15 +16,15 @@ class Usuario:
         def cambiar_nombre_perfil(self):
             print("Se cambió el nombre.")
         
-usuario1 = Usuario("Nacho", "Dapena Teijeiro", )
+usuario1 = Usuario("Nacho", "Dapena Teijeiro", 
+                   55, "C/ lo que sea nº 1", "6548345")
+#usuario2 = Usuario("")
+print(usuario1.edad)
     
     
     
     
-    
-    
-    
-   ''' # Atributos
+''' Atributos
     nombre = "Sin nombre"
     apellidos = "Sin apellidos"
     edad = 0
