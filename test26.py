@@ -11,7 +11,7 @@ class Usuario:
         self.telefono = telefono
         
     def iniciar_sesion(self):
-            print("El usuario ha iniciado la sesión.")
+            print(f"El usuario {self.nombre} ha iniciado la sesión.")
     def cerrar_sesion(self):
             print("El usuario ha cerrado la sesión.")
     def cambiar_nombre_perfil(self):
